@@ -1,0 +1,6 @@
+{
+  "name": "Global Solartique — Zero-IP & 동적 RWA Visa 결제 플랫폼",
+  "description": "Zero-IP 객체 통신(KCAT OT-OCN) 및 동적 부동산 RWA(SRET) 담보 부분 유동화 기반 글로벌 Visa 1초 결제 인터랙티브 프로토타입",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

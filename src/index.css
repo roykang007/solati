@@ -1,0 +1,249 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", "Pretendard", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Pretendard Variable", "Pretendard", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.iridescent-gradient {
+  background: linear-gradient(135deg, #6366f1 0%, #3b82f6 52%, #8b5cf6 100%);
+}
+
+.iridescent-text {
+  background: linear-gradient(135deg, #6366f1 0%, #3b82f6 52%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.visa-glass-card {
+  background:
+    radial-gradient(circle at 14% 18%, rgba(99, 102, 241, 0.92) 0%, rgba(59, 130, 246, 0.72) 42%, rgba(139, 92, 246, 0.88) 100%);
+  box-shadow:
+    0 22px 44px -18px rgba(99, 102, 241, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.42);
+}
+
+.phone-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.phone-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.phone-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+/* SOLTI (솔티) Clay Mascot Animations */
+@keyframes solti-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-7px) rotate(1.2deg); }
+}
+
+@keyframes solti-jump {
+  0%, 100% { transform: translateY(0px) scaleX(1.06) scaleY(0.93); }
+  35% { transform: translateY(-15px) scaleX(0.95) scaleY(1.06); }
+  55% { transform: translateY(-16px) scaleX(0.96) scaleY(1.05); }
+  85% { transform: translateY(1px) scaleX(1.07) scaleY(0.92); }
+}
+
+@keyframes solti-shadow-float {
+  0%, 100% { transform: scaleX(1); opacity: 0.24; }
+  50% { transform: scaleX(0.8); opacity: 0.13; }
+}
+
+@keyframes solti-shadow-jump {
+  0%, 100% { transform: scaleX(1.08); opacity: 0.28; }
+  45% { transform: scaleX(0.58); opacity: 0.1; }
+}
+
+@keyframes solti-halo-bob {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(-3px) rotate(3deg); }
+}
+
+@keyframes solti-blink {
+  0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+  46%, 94% { transform: scaleY(0.1); }
+}
+
+@keyframes solti-orbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes solti-radar-sweep {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes solti-shield-wave {
+  0% { transform: scale(0.74); opacity: 0.85; }
+  100% { transform: scale(1.48); opacity: 0; }
+}
+
+@keyframes solti-scan-beam {
+  0%, 100% { transform: translateX(-16px); opacity: 0.35; }
+  50% { transform: translateX(16px); opacity: 0.95; }
+}
+
+@keyframes solti-sparkle {
+  0%, 100% { transform: scale(0.4) rotate(0deg); opacity: 0.25; }
+  50% { transform: scale(1.18) rotate(22deg); opacity: 1; }
+}
+
+@keyframes solti-pop {
+  0% { transform: scale(0.84) translateY(6px); opacity: 0.6; }
+  60% { transform: scale(1.05) translateY(-4px); opacity: 1; }
+  100% { transform: scale(1) translateY(0px); opacity: 1; }
+}
+
+@keyframes solti-progress-780 {
+  0% { width: 8%; }
+  72% { width: 92%; }
+  100% { width: 100%; }
+}
+
+.solti-clay-orb {
+  background: radial-gradient(circle at 30% 24%, #ffffff 0%, #eef2ff 36%, #c7d2fe 74%, #a5b4fc 100%);
+  box-shadow:
+    inset -8px -10px 18px rgba(79, 70, 229, 0.28),
+    inset 7px 8px 14px rgba(255, 255, 255, 0.95),
+    0 14px 28px -10px rgba(99, 102, 241, 0.45);
+}
+
+.solti-clay-orb-success {
+  background: radial-gradient(circle at 30% 24%, #ffffff 0%, #eef2ff 35%, #c7d2fe 70%, #99f6e4 100%);
+  box-shadow:
+    inset -8px -10px 18px rgba(16, 185, 129, 0.22),
+    inset 7px 8px 14px rgba(255, 255, 255, 0.96),
+    0 14px 28px -10px rgba(99, 102, 241, 0.4);
+}
+
+.solti-clay-visor {
+  background: linear-gradient(165deg, #1e1b4b 0%, #0f172a 55%, #020617 100%);
+  box-shadow:
+    inset 0 2px 5px rgba(255, 255, 255, 0.2),
+    inset 0 -3px 6px rgba(99, 102, 241, 0.35),
+    0 3px 8px rgba(15, 23, 42, 0.22);
+}
+
+.animate-solti-float {
+  animation: solti-float 2.8s ease-in-out infinite;
+}
+
+.animate-solti-jump {
+  animation: solti-jump 0.62s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-solti-shadow-float {
+  animation: solti-shadow-float 2.8s ease-in-out infinite;
+}
+
+.animate-solti-shadow-jump {
+  animation: solti-shadow-jump 0.62s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-solti-halo {
+  animation: solti-halo-bob 2.4s ease-in-out infinite;
+}
+
+.animate-solti-blink {
+  transform-origin: center;
+  animation: solti-blink 3.4s ease-in-out infinite;
+}
+
+.animate-solti-orbit {
+  animation: solti-orbit 1.15s linear infinite;
+}
+
+.animate-solti-orbit-reverse {
+  animation: solti-orbit 1.7s linear infinite reverse;
+}
+
+.animate-solti-radar {
+  animation: solti-radar-sweep 1.35s linear infinite;
+}
+
+.animate-solti-shield-wave {
+  animation: solti-shield-wave 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-solti-shield-wave-delay {
+  animation: solti-shield-wave 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.8s infinite;
+}
+
+.animate-solti-scan-beam {
+  animation: solti-scan-beam 1.05s ease-in-out infinite;
+}
+
+.animate-solti-sparkle {
+  animation: solti-sparkle 1.35s ease-in-out infinite;
+}
+
+.animate-solti-pop {
+  animation: solti-pop 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.1) both;
+}
+
+.animate-solti-progress {
+  animation: solti-progress-780 0.78s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  html,
+  body,
+  #root {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  table,
+  pre,
+  blockquote {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
